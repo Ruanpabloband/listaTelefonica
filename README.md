@@ -22,7 +22,7 @@ Menu interativo em modo console
 ​
 
 # 🧱 Estrutura do Projeto
-text
+```text
 src/
  ├── Entidades/
  │    ├── Contato.java
@@ -31,6 +31,8 @@ src/
  ├── Sistema/
  │    ├── ListaTelefonica.java
  │    └── Main.java
+```
+
 Entidades
 Contato (classe abstrata)
 Representa um contato genérico, funcionando como superclasse para os demais tipos de contato.
